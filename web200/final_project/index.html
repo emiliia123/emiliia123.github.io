@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slice &amp; Smile | Pizza Ordering</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="order.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a class="logo" href="index.html">Slice &amp; Smile</a>
+            <span>Pizza made your way.</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h1>Build your pizza order</h1>
+            <p>Choose a size and toppings for each pizza.
+                Your total updates as you go.</p>
+        </section>
+
+        <form id="order-form">
+            <div class="layout">
+                <div>
+                    <section class="panel">
+                        <h2>Customize your pizzas</h2>
+                        <p class="muted">Each pizza can have its own size and toppings.</p>
+
+                        <div id="pizza-list"></div>
+
+                        <button class="secondary" type="button" id="add-pizza">
+                            + Add another pizza
+                        </button>
+                    </section>
+
+                    <section class="panel">
+                        <h2>Delivery details</h2>
+                        <p class="muted">All fields except comments are required.</p>
+
+                        <div class="fields">
+                            <label for="name">Full name
+                                <input id="name" name="name" type="text" required>
+                            </label>
+
+                            <label for="phone">Phone number
+                                <input id="phone" name="phone" type="tel" required>
+                            </label>
+
+                            <label for="email">Email
+                                <input id="email" name="email" type="email" required>
+                            </label>
+
+                            <label for="address">Delivery address
+                                <input id="address" name="address" type="text" required>
+                            </label>
+
+                            <label class="wide" for="comments">
+                                Special notes or delivery instructions
+                                <textarea id="comments" name="comments" rows="3"></textarea>
+                            </label>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="panel summary">
+                    <h2>Order summary</h2>
+
+                    <div id="order-items"></div>
+
+                    <dl class="totals" aria-live="polite">
+                        <div>
+                            <dt>Number of pizzas</dt>
+                            <dd id="count">1</dd>
+                        </div>
+
+                        <div>
+                            <dt>Subtotal</dt>
+                            <dd id="subtotal">$0.00</dd>
+                        </div>
+
+                        <div>
+                            <dt>Sales tax (10%)</dt>
+                            <dd id="tax">$0.00</dd>
+                        </div>
+
+                        <div class="total">
+                            <dt>Total</dt>
+                            <dd id="total">$0.00</dd>
+                        </div>
+                    </dl>
+
+                    <button id="submit-order" type="submit">
+                        Place demo order
+                    </button>
+
+                    <p class="muted small">
+                        Class project only. No payment or real delivery.
+                    </p>
+
+                    <p id="message" role="status" aria-live="polite"></p>
+                </aside>
+            </div>
+        </form>
+    </main>
+
+    <footer>Slice &amp; Smile | WEB200 Final Project</footer>
+</body>
+</html>
